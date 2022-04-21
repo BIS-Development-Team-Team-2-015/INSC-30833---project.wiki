@@ -11,6 +11,7 @@ Meet the Team:
 Kristen Fernando & Lauren: Madrid, Spain
 Raul Delvalle, Cole Howard, Hunter Williams: Fort Worth, Texas
 
-A) Requirements Document:
+Project Overview: The purpose is to apply the techniques and concepts discussed in class to help a company's operations undergo a digital operation.
+Purpose: The team is eager to work with Jetsetters to enhance the customer-facing components of the business with the application design, development, and implementation process.
 B) Initial Application Prototype 
 C) Final Application Prototype
